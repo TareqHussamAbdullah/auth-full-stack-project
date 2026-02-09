@@ -1,0 +1,43 @@
+//BACKEND
+//npm init -y
+//npm i express cookie-parser mailtrap bcryptjs dotenv jsonwebtoken mongoose crypto
+//npm i nodemon -D
+//nodemon run
+//npm i cors
+
+
+//FRONTEND
+//npm create vite@latest .
+//npm run dev
+//npm install tailwindcss @tailwindcss/vite
+// delete every thing in src/index.css and add @import "tailwindcss"; in src/index.css
+/*
+Add
+import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
+
+// https://vite.dev/config/
+export default defineConfig({
+  plugins: [
+    react({
+      babel: {
+        plugins: [['babel-plugin-react-compiler']],
+      },
+    }),
+    tailwindcss(),
+  ],
+})
+in frontend/vite.config.js
+*/
+//npm i react-router-dom
+//npm i framer-motion
+//npm i lucide-react
+//npm i zustand
+//npm i axios
+//npm i react-hot-toast
+
+
+
+https://www.youtube.com/watch?v=pmvEgZC55Cg
+https://github.com/burakorkmez/mern-advanced-auth/tree/master
